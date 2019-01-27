@@ -7,7 +7,7 @@ Moodle activity module, letting the teacher run a preplanned quiz with the power
 Welcome to the official user documentation for the [JazzQuiz activity module](https://moodle.org/plugins/mod_jazzquiz).
 
 * **Teachers**
-  1. [Creating a new quiz](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Creating-a-new-quiz).
+  1. [Creating a JazzQuiz activity](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Creating-a-JazzQuiz-activity).
 * **Students**
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Installation-instructions#installation-instructions).
