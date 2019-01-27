@@ -8,6 +8,9 @@ Welcome to the official user documentation for the [JazzQuiz activity module](ht
 
 * **Teachers**
   1. [Creating a JazzQuiz activity](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Creating-a-JazzQuiz-activity).
+  2. [Running a JazzQuiz session](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Running-a-JazzQuiz-session).
+  3. [JazzQuiz use cases](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/JazzQuiz-use-cases).
+  4. [Custom questions for improvisation](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Custom-questions-for-improvisation).
 * **Students**
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Installation-instructions#installation-instructions).
