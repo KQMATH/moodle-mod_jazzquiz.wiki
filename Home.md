@@ -16,3 +16,6 @@ Welcome to the official user documentation for the [JazzQuiz activity module](ht
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Installation-instructions#installation-instructions).
 * **[Developers](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Developer).
+* Design considerations
+  * [Architecture](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Architecture).
+  * [Anonymity](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Anonymity).
