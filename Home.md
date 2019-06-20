@@ -20,3 +20,5 @@ Welcome to the official user documentation for the [JazzQuiz activity module](ht
   * [Architecture](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Architecture).
   * [Anonymity](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Anonymity).
   * [Review](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Review).
+* Pages under developmend
+  * [Improvise FAQ](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Improvise-FAQ).
