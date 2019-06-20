@@ -13,11 +13,9 @@ Instead of downloading the zip file, you can clone the git repo.  Such a working
 
 #### Branches
 
-- develop
-- master
-- vX.X . Release branch.  These branches are only updated with bugfixes to produce minor revisions.
-
-**TODO** Add comments.  Add release branches.
+- vX.X - Release branch.  These branches are only updated with bugfixes to produce minor revisions.
+- master - Stable branch, usually identical to the most recent release.
+- develop - The bleeding edge. It is likely to be working, since experiemental development is made on separate branches.
 
 # Configuration
 If you are using mathematics, make sure MathJax is enabled.
