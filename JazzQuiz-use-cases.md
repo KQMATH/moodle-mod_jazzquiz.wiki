@@ -16,7 +16,7 @@ JazzQuiz focuses on a joint review of problems encountered between the teacher a
 ## Step by step problem solving
 Presenting an example or pattern solution very often fails to engage the students, and we know that learning depends on the students reflecting upon the solution. JazzQuiz can be used to engage the students, and motivate them to reflect upon individual steps of a solution. The example should be presented as a problem, with a clear question to answer, but asking for a complete answer in the quiz system will produce little activity if the problem is complex. However, one may ask for input for every step of the solution. For instance,
 
-1. Initial brainstorming. Any ideas for solution approach? Often, there is more than one approach, and they can be discussed and compared.
+1. Initial brainstorming. Any ideas for solution approach? Often, there is more than one approach, and it is worth hearing them all, before any is developed. It makes sense to let the students see the responses as they come in, and allow them to propose follow-up ideas. During the review, ideas can be compared.  Futile ideas can be rejected explored and explained before they are rejected, and promising ideas can be developed in subsequent questions.
 2. Given an algebraic expression. How can we simplify this? Often, this will produce several non-equivalent but good answers, which can be combined in any way.
 3. What rule do we need to differentiate this expression?
 
