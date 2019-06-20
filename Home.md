@@ -19,3 +19,4 @@ Welcome to the official user documentation for the [JazzQuiz activity module](ht
 * Design considerations
   * [Architecture](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Architecture).
   * [Anonymity](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Anonymity).
+  * [Review](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Review).
