@@ -1,8 +1,5 @@
 # Custom questions for improvisation
 
-Improvisation questions are added just like normal questions. To be recognised for improvisation, the question must
+Improvisation questions are added just like any other question; they are recognised by the title which must be prefixed by the string {IMPROV} (with braces, no leading or trailing space).
 
-1. have a title prefixed by the string {IMPROV} (with braces, no leading or trailing space)
-2. be placed in a category under the activity
-
-Note that IMPROV questions should not (normally) be added to the quiz activity itself.
+Note that IMPROV questions should not (normally) be added to the quiz activity itself. If they are, they will be included in the question sequence in addition to being available from the «improvise» menu.
