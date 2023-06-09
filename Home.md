@@ -1,4 +1,12 @@
 # JazzQuiz
+
+**Note**
+This wiki is no longer maintained.
+The documentation has been moved to
+the [KQMath Wiki](https://kqmath.github.io/),
+see [https://kqmath.github.io/docs/jazzquiz/](https://kqmath.github.io/docs/jazzquiz/).
+
+
 Moodle activity module, letting the teacher run a preplanned quiz with the power of improvisation.
 * [Project README](https://github.com/KQMATH/moodle-mod_jazzquiz#readme)
 * [Credits](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki/Credits)
